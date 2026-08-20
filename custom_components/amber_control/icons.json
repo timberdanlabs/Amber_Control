@@ -1,0 +1,77 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "price_spike": {
+        "default": "mdi:lightning-bolt"
+      },
+      "override_active": {
+        "default": "mdi:battery-alert"
+      }
+    },
+    "sensor": {
+      "general_price": {
+        "default": "mdi:currency-usd"
+      },
+      "feed_in_price": {
+        "default": "mdi:solar-power"
+      },
+      "controlled_load_price": {
+        "default": "mdi:clock-outline"
+      },
+      "renewables": {
+        "default": "mdi:leaf"
+      },
+      "state_of_charge": {
+        "default": "mdi:battery-high"
+      },
+      "battery_power": {
+        "default": "mdi:battery-charging"
+      },
+      "solar_power": {
+        "default": "mdi:solar-power"
+      },
+      "household_load": {
+        "default": "mdi:home-lightning-bolt"
+      },
+      "grid_power": {
+        "default": "mdi:transmission-tower"
+      },
+      "stored_energy": {
+        "default": "mdi:battery-heart-variant"
+      },
+      "smartshift_mode": {
+        "default": "mdi:state-machine"
+      },
+      "smartshift_description": {
+        "default": "mdi:information-outline"
+      },
+      "active_override": {
+        "default": "mdi:tune"
+      },
+      "api_status": {
+        "default": "mdi:api"
+      },
+      "rate_limit_remaining": {
+        "default": "mdi:gauge"
+      }
+    },
+    "number": {
+      "min_reserve_level": {
+        "default": "mdi:battery-heart-variant"
+      }
+    },
+    "select": {
+      "strategy_profile": {
+        "default": "mdi:shield-car"
+      },
+      "battery_override": {
+        "default": "mdi:tune-vertical"
+      }
+    },
+    "switch": {
+      "solar_curtailment": {
+        "default": "mdi:solar-power-variant"
+      }
+    }
+  }
+}

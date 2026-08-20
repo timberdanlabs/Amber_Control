@@ -15,6 +15,7 @@ import voluptuous as vol
 from .api import AmberApiClient, AmberApiError, ExponentialBackoffRateLimiter
 from .const import (
     CONF_API_TOKEN,
+    CONF_CUSTOMER_NAME,
     CONF_DEMAND_WINDOW_PRICE,
     CONF_ENABLE_SMARTSHIFT,
     CONF_ENABLE_WEBSOCKET,

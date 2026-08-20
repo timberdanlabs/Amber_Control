@@ -1,0 +1,18 @@
+{
+  "domain": "amber_control",
+  "name": "Amber Control",
+  "codeowners": ["@timdaniels", "@timberdanlabs"],
+  "config_flow": true,
+  "documentation": "https://github.com/timberdanlabs/amber_control",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/timberdanlabs/amber_control/issues",
+  "requirements": [
+    "amberelectric>=2.0.0",
+    "pycognito>=2024.5.1",
+    "requests>=2.31.0",
+    "websockets>=12.0",
+    "http-sf>=0.1.6"
+  ],
+  "version": "1.0.0"
+}

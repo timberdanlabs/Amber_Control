@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Amber Control: Connect API",
+        "description": "Enter your Amber Electric API token from https://app.amber.com.au/developers/",
+        "data": {
+          "api_token": "Amber API Token",
+          "pricing_mode": "Pricing Mode",
+          "enable_websocket": "Enable Live WebSocket Stream"
+        }
+      },
+      "site": {
+        "title": "Select Amber Site",
+        "description": "Select the electricity site to manage:",
+        "data": {
+          "site_id": "Site"
+        }
+      },
+      "smartshift": {
+        "title": "SmartShift Battery Management (Optional)",
+        "description": "To enable battery automation, reserve sliders, manual overrides, and power telemetry, enter your Amber login details:",
+        "data": {
+          "enable_smartshift": "Enable SmartShift Battery Control",
+          "username": "Amber Account Email",
+          "password": "Amber Account Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_api_token": "Invalid API token. Please check your token on the Amber developer portal.",
+      "cannot_connect": "Failed to connect to the Amber API. Please check your network connection.",
+      "no_sites_found": "No active electricity sites found for this API token.",
+      "invalid_smartshift_auth": "SmartShift authentication failed. Please verify your email and password.",
+      "cannot_connect_smartshift": "Could not connect to Amber SmartShift backend."
+    },
+    "abort": {
+      "already_configured": "This Amber site is already configured in Home Assistant."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Amber Control Options",
+        "data": {
+          "pricing_mode": "Pricing Mode",
+          "forecast_intervals": "Forecast Horizon (Intervals)",
+          "enable_websocket": "Enable Live WebSocket Stream",
+          "demand_window_price": "Demand Window Price Penalty ($/kWh)"
+        }
+      }
+    }
+  }
+}

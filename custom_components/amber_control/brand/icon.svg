@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Amber Electric Signature Vibrant Emerald/Lime Gradient -->
+    <linearGradient id="amberGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9D" />
+      <stop offset="45%" stop-color="#05DF72" />
+      <stop offset="100%" stop-color="#00A854" />
+    </linearGradient>
+
+    <!-- FluxEM Cyan to Amber Green Energy Accent -->
+    <linearGradient id="fluxAmberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#00FF9D" />
+      <stop offset="100%" stop-color="#05DF72" />
+    </linearGradient>
+
+    <!-- Soft Ambient Glow -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow Backdrop -->
+  <circle cx="256" cy="256" r="165" fill="#05DF72" opacity="0.15" filter="url(#glow)" />
+
+  <!-- Amber Electric 'a' / Energy Control Flow -->
+  <g filter="url(#glow)">
+    <!-- Fluid outer loop of lowercase 'a' -->
+    <path 
+      d="M 256 95 
+         C 345 95 417 167 417 256 
+         C 417 345 345 417 256 417 
+         C 167 417 95 345 95 256 
+         C 95 196 128 144 178 116" 
+      fill="none" 
+      stroke="url(#amberGreen)" 
+      stroke-width="48" 
+      stroke-linecap="round" 
+    />
+    
+    <!-- Central Control Spark / Energy Pulse -->
+    <path 
+      d="M 276 175 
+         L 214 270 
+         L 266 270 
+         L 242 338 
+         L 306 242 
+         L 254 242 Z" 
+      fill="url(#fluxAmberGrad)" 
+      stroke="url(#fluxAmberGrad)" 
+      stroke-width="6" 
+      stroke-linejoin="round" 
+    />
+  </g>
+</svg>

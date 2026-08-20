@@ -1,0 +1,89 @@
+set_override:
+  name: Set Battery Override
+  description: Triggers a manual battery override (charge, discharge/export, preserve, or self-consume) for a set duration.
+  fields:
+    action:
+      name: Action
+      description: The battery override action to execute.
+      required: true
+      example: CHARGE
+      selector:
+        select:
+          options:
+            - label: Force Charge (Import)
+              value: CHARGE
+            - label: Force Discharge (Export)
+              value: DISCHARGE
+            - label: Preserve Battery (100% Reserve)
+              value: PRESERVE
+            - label: Self-Consume (20% Reserve)
+              value: SELF_CONSUME
+    duration_minutes:
+      name: Duration (Minutes)
+      description: How many minutes the override should remain active before returning to SmartShift auto mode.
+      required: false
+      default: 60
+      example: 60
+      selector:
+        number:
+          min: 5
+          max: 1440
+          unit_of_measurement: min
+
+cancel_override:
+  name: Cancel Battery Override
+  description: Cancels any active manual battery override and returns the battery to automated SmartShift optimization.
+  fields:
+    override_id:
+      name: Override ID
+      description: Specific override ID to cancel (optional, cancels effective override if omitted).
+      required: false
+      example: "ov_12345"
+      selector:
+        text:
+
+set_min_reserve:
+  name: Set Battery Minimum Reserve
+  description: Sets the minimum battery state of charge (SOC %) reserve level.
+  fields:
+    min_reserve_percent:
+      name: Minimum Reserve %
+      description: Minimum reserve battery percentage (5% to 100%).
+      required: true
+      example: 20
+      selector:
+        number:
+          min: 5
+          max: 100
+          unit_of_measurement: "%"
+
+set_strategy_profile:
+  name: Set Strategy Profile
+  description: Changes the SmartShift battery strategy optimization profile.
+  fields:
+    profile:
+      name: Strategy Profile
+      description: Strategy profile optimization level.
+      required: true
+      example: aggressive
+      selector:
+        select:
+          options:
+            - label: Aggressive
+              value: aggressive
+            - label: Moderate
+              value: moderate
+            - label: Conservative
+              value: conservative
+
+toggle_solar_curtailment:
+  name: Toggle Solar Curtailment
+  description: Enables or disables solar inverter curtailment during negative feed-in spikes.
+  fields:
+    enabled:
+      name: Enabled
+      description: True to enable solar curtailment, False to disable.
+      required: true
+      example: true
+      selector:
+        boolean:

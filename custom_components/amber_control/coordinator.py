@@ -126,7 +126,7 @@ class AmberControlDataCoordinator(DataUpdateCoordinator[AmberControlCoordinatorD
         self._cdf_store = cdf_store
         self._observations = observations
         self._polling_manager = SmartPollingManager(
-            confirmation_timeout=self._confirmation_timeout,
+            interval_length=self.site.interval_length or 30,
             observations=observations,
         )
         self._interval_processor = IntervalProcessor(self._pricing_mode)
